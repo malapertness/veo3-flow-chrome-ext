@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Moonshot — Update</title>
+  <link rel="stylesheet" href="update.css">
+</head>
+<body>
+  <div class="up-wrap">
+    <div class="up-head">
+      <img src="logo.png" alt="Moonshot" class="up-logo">
+      <div>
+        <h1 class="up-title">Moonshot update</h1>
+        <p class="up-sub" id="upVersions">Checking for updates…</p>
+      </div>
+    </div>
+
+    <div class="up-card" id="upCard">
+      <div id="upState" class="up-state">Checking…</div>
+      <ul id="upNotes" class="up-notes" hidden></ul>
+    </div>
+
+    <div class="up-actions">
+      <button type="button" id="btnUpdate" class="up-btn" hidden>Update now</button>
+      <button type="button" id="btnCheck" class="up-btn secondary">Check again</button>
+    </div>
+
+    <ol id="upSteps" class="up-steps" hidden>
+      <li>Download the new build from the button above (it opens the .zip from our site).</li>
+      <li>Unzip it over the folder you installed the extension from (replace the old files).</li>
+      <li>Open <code>about:debugging#/runtime/this-firefox</code> → find Moonshot → click <b>Reload</b>.</li>
+      <li>Come back here — the banner disappears once the new version is running.</li>
+    </ol>
+
+    <p id="upStatus" class="up-status" role="status" aria-live="polite"></p>
+
+    <div class="up-card up-manual" id="upManual" hidden>
+      <h2 class="up-manual-title">Or update manually — download from our website</h2>
+      <p class="up-manual-sub">If the one-click update asks for something you don't want to allow (or fails), download the new extension files from our site and replace them yourself:</p>
+      <div class="up-actions">
+        <a id="btnZip" class="up-btn" href="#" download>Download the new version (.zip)</a>
+      </div>
+      <ol id="upManualSteps" class="up-steps"></ol>
+      <p class="up-manual-foot">Direct link: <a id="linkZip" href="#" target="_blank" rel="noopener">open download page</a></p>
+    </div>
+
+    <p class="up-foot">Source: <span id="upBase">veo.m00nshots.store</span> · Your Google Flow data stays untouched.</p>
+  </div>
+  <script src="update.js"></script>
+</body>
+</html>

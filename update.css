@@ -1,0 +1,42 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: #111211;
+  color: #f1f2f1;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 40px 18px;
+}
+.up-wrap { width: 100%; max-width: 560px; }
+.up-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.up-logo { width: 46px; height: 46px; border-radius: 12px; }
+.up-title { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.up-sub { font-size: 13px; color: #939793; margin-top: 2px; }
+.up-card {
+  background: #151615; border: 1px solid #252725; border-radius: 12px;
+  padding: 16px 18px;
+}
+.up-state { font-size: 14px; font-weight: 600; }
+.up-state.ok { color: #22e56d; }
+.up-state.warn { color: #f0b90b; }
+.up-notes { margin: 10px 0 0 18px; color: #c6cbc6; font-size: 13px; line-height: 1.55; }
+.up-actions { display: flex; gap: 10px; margin: 16px 0 4px; flex-wrap: wrap; }
+.up-btn {
+  appearance: none; border: 1px solid #22e56d; background: #22e56d; color: #07120b;
+  font: 700 14px/1 inherit; padding: 12px 20px; border-radius: 10px; cursor: pointer;
+}
+.up-btn.secondary { background: transparent; color: #d7dcd7; border-color: #2c2f2c; }
+.up-btn[disabled] { opacity: 0.55; cursor: default; }
+.up-steps { margin: 14px 0 0 20px; font-size: 13px; color: #b5bab5; line-height: 1.6; }
+.up-steps code { background: #1b1d1b; padding: 1px 6px; border-radius: 5px; font-size: 12px; }
+.up-status { min-height: 20px; margin-top: 14px; font-size: 13px; color: #939793; white-space: pre-wrap; }
+.up-status.err { color: #ef5350; }
+.up-status.ok { color: #22e56d; }
+.up-foot { margin-top: 18px; font-size: 11px; color: #616561; }
+.up-manual { margin-top: 18px; }
+.up-manual-title { font-size: 15px; font-weight: 700; }
+.up-manual-sub { font-size: 12.5px; color: #939793; margin-top: 6px; line-height: 1.5; }
+.up-manual-foot { font-size: 11.5px; color: #616561; margin-top: 10px; }
+.up-manual-foot a { color: #22e56d; text-decoration: none; }
+.up-btn[href] { display: inline-block; text-decoration: none; }
